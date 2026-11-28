@@ -1,0 +1,78 @@
+@FDS
+# PIZZAS E LANCHES
+Pizza de frigideira com massa de aveia | 20 min | 2 porções
+I: 2 ovos; 4 colheres (sopa) de aveia; 3 colheres (sopa) de leite; molho de tomate; queijo muçarela; tomate e orégano
+P: Bata ovos, aveia e leite.; Despeje em frigideira untada e doure dos dois lados.; Cubra com molho, queijo e tomate.; Tampe até o queijo derreter.
+D: Massa pronta em 5 minutos, sem fermento.
+
+Pizza de pão sírio | 15 min | 2 porções
+I: 2 pães sírios integrais; molho de tomate; muçarela; frango desfiado ou atum; orégano
+P: Espalhe o molho no pão.; Cubra com queijo e recheio.; Asse na air fryer por 6 min a 180 °C.; Finalize com orégano.
+D: A pizza de sexta que não vira delivery.
+
+Hambúrguer caseiro no prato | 25 min | 4 unidades
+I: 400 g de carne moída; 1/2 cebola ralada; sal e pimenta; pão de hambúrguer integral; alface, tomate e queijo
+P: Tempere a carne e modele 4 hambúrgueres.; Grelhe 4 min de cada lado.; Monte com salada e queijo.; Sirva com batata rústica (receita ao lado).
+D: Congele os discos crus separados por papel-manteiga.
+
+Batata rústica de air fryer | 25 min | 3 porções
+I: 3 batatas com casca em gomos; 1 colher (sopa) de azeite; alecrim, páprica e sal
+P: Tempere as batatas.; Coloque na air fryer a 200 °C.; Asse 20 min, sacudindo na metade.; Sirva quente.
+D: Sem óleo de fritura e crocante.
+
+Wrap de frango crocante | 20 min | 2 unidades
+I: 2 tortilhas integrais; 200 g de frango empanado na aveia e assado; alface; tomate; molho de iogurte
+P: Empane o frango na aveia temperada e asse 12 min.; Aqueça as tortilhas.; Recheie com salada, frango e molho.; Enrole e corte ao meio.
+D: Molho: iogurte, limão, sal e cebolinha.
+
+Cachorro-quente de frango desfiado | 20 min | 4 unidades
+I: 4 pães de cachorro-quente; 2 xícaras de frango desfiado ao molho de tomate; milho; batata palha opcional
+P: Prepare o frango ao molho.; Abra os pães.; Recheie com frango e milho.; Finalize com pouco de batata palha.
+D: Agrada a família inteira.
+
+Tapioca de pizza | 10 min | 1 unidade
+I: 3 colheres (sopa) de goma de tapioca; molho de tomate; muçarela; tomate; orégano
+P: Espalhe a goma na frigideira.; Quando firmar, vire.; Cubra com molho, queijo e tomate.; Tampe até derreter.
+D: Lanche de domingo em 10 minutos.
+
+# PETISCOS
+Frango à passarinho de air fryer | 25 min | 3 porções
+I: 500 g de coxinha da asa; alho; limão; sal; salsinha
+P: Tempere o frango com alho, limão e sal por 10 min.; Asse na air fryer a 200 °C por 20 min.; Sacuda na metade.; Finalize com salsinha e alho dourado.
+D: Petisco de jogo sem fritura.
+
+Iscas de peixe empanadas | 20 min | 2 porções
+I: 300 g de tilápia em tiras; 1 ovo; farinha de aveia ou farinha panko; limão e sal
+P: Tempere o peixe com limão e sal.; Passe no ovo e na farinha.; Asse na air fryer a 200 °C por 12 min.; Sirva com limão.
+D: Crocante por fora, sem óleo.
+
+Bolinho de arroz assado | 25 min | 12 unidades
+I: 2 xícaras de arroz cozido; 1 ovo; 2 colheres (sopa) de queijo ralado; salsinha; 2 colheres (sopa) de aveia
+P: Misture tudo.; Modele bolinhos.; Asse na air fryer a 200 °C por 15 min.; Sirva morno.
+D: Aproveita o arroz que sobrou.
+
+Pipoca de panela temperada | 10 min | 2 porções
+I: 1/2 xícara de milho de pipoca; 1 colher (chá) de azeite; sal, páprica ou ervas
+P: Aqueça o azeite com 3 grãos.; Quando estourarem, junte o resto e tampe.; Chacoalhe até parar de estourar.; Tempere.
+D: Pra sessão de filme, troque o saco de salgadinho.
+
+Chips de batata-doce | 25 min | 2 porções
+I: 1 batata-doce em lâminas finas; sal; páprica; spray de azeite
+P: Seque bem as lâminas.; Tempere.; Asse na air fryer a 180 °C por 15 a 20 min, sacudindo.; Deixe esfriar pra crocar.
+D: Use mandolina pra fatiar fino.
+
+# DOCE DE FIM DE SEMANA
+Petit gâteau de caneca | 5 min | 1 porção
+I: 1 ovo; 1 colher (sopa) de cacau; 1 colher (sopa) de farinha; 1 colher (sopa) de açúcar mascavo; 1 quadradinho de chocolate 70%
+P: Misture ovo, cacau, farinha e açúcar.; Coloque o chocolate no meio.; Micro-ondas por 50 s.; Coma morno.
+D: Porção única: a sobremesa da noite de pausa.
+
+Pavê de morango no pote | 15 min | 4 potes
+I: 8 biscoitos de maisena; 1 pote de iogurte grego; 1 colher (sopa) de mel; 1 xícara de morangos
+P: Esfarele os biscoitos.; Misture o iogurte com o mel.; Monte camadas nos potes.; Gele por 1 h.
+D: Já vem porcionado.
+
+Churros de air fryer | 20 min | 10 unidades
+I: 1 xícara de água; 1 xícara de farinha; 1 colher (sopa) de manteiga; canela e açúcar pra polvilhar
+P: Ferva a água com a manteiga e junte a farinha, mexendo.; Coloque no saco de confeitar e modele.; Asse na air fryer a 200 °C por 10 min.; Passe na canela com pouco açúcar.
+D: Petisco doce pra dividir.

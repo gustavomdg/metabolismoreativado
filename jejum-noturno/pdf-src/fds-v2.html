@@ -1,0 +1,131 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>Cardápio do Fim de Semana</title><style>
+@font-face{font-family:M;src:url(../../fonts/montserrat-latin-400-normal.woff2);font-weight:400}
+@font-face{font-family:M;src:url(../../fonts/montserrat-latin-600-normal.woff2);font-weight:600}
+@font-face{font-family:M;src:url(../../fonts/montserrat-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:M;src:url(../../fonts/montserrat-latin-800-normal.woff2);font-weight:800}
+@font-face{font-family:M;src:url(../../fonts/montserrat-latin-900-normal.woff2);font-weight:900}
+@font-face{font-family:C;src:url(../../fonts/Caveat-600n-latin.woff2);font-weight:600}
+@font-face{font-family:C;src:url(../../fonts/Caveat-600n-latin-ext.woff2);font-weight:600;unicode-range:U+0100-024F}
+:root{--g:#16352B;--g2:#24503F;--t:#FF6A3D;--cr:#FFF6EC;--y:#FFD36E;--mt:#CDEBD8;--tx:#1d2a24;--mu:#5d6b64;--ln:#ead9c6}
+@page{size:A4;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:M,sans-serif;color:var(--tx);font-size:11.5pt;line-height:1.5;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.pg{width:210mm;height:297mm;padding:20mm 18mm 18mm;position:relative;overflow:hidden;page-break-after:always;background:var(--cr)}
+.pg:last-child{page-break-after:auto}
+.pg .num{position:absolute;bottom:9mm;left:18mm;right:18mm;display:flex;justify-content:space-between;font-size:8pt;color:var(--mu);border-top:1px solid var(--ln);padding-top:3mm}
+.kick{font-size:8.5pt;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--t);margin-bottom:3mm}
+h1{font-size:30pt;font-weight:900;line-height:1.05;color:var(--g)}
+h2{font-size:21pt;font-weight:900;line-height:1.12;color:var(--g);margin-bottom:5mm}
+h3{font-size:12.5pt;font-weight:800;color:var(--g);margin:5mm 0 2mm}
+p{margin-bottom:3mm}
+.hand{font-family:C,cursive;font-size:17pt;color:var(--t);line-height:1.1}
+.lead{font-size:13pt;color:var(--g2);font-weight:600}
+.box{background:#fff;border:1.5px solid var(--ln);border-radius:4mm;padding:5mm 6mm;margin:4mm 0}
+.box.g{background:var(--g);color:#fff;border-color:var(--g)}
+.box.g h3,.box.g b{color:var(--y)}
+.box.m{background:var(--mt);border-color:#b5dcc4}
+.box.y{background:#FFF0C8;border-color:#f3d98d}
+ul.c{list-style:none}
+ul.c li{padding-left:7mm;position:relative;margin-bottom:2mm}
+ul.c li:before{content:"";position:absolute;left:0;top:1.2mm;width:3.4mm;height:3.4mm;border:1.6px solid var(--g);border-radius:1mm;background:#fff}
+ul.d{padding-left:5mm}ul.d li{margin-bottom:1.6mm}
+.step{display:flex;gap:5mm;margin-bottom:4.2mm;align-items:flex-start}
+.step .n{flex:0 0 11mm;height:11mm;border-radius:50%;background:var(--t);color:#fff;font-weight:900;font-size:15pt;display:flex;align-items:center;justify-content:center}
+.step h4{font-size:12pt;font-weight:800;color:var(--g);margin-bottom:1mm}
+.step p{margin:0;font-size:10.5pt}
+.step .why{font-size:9.5pt;color:var(--mu);margin-top:1mm}
+table{width:100%;border-collapse:collapse;font-size:10pt;background:#fff}
+th,td{border:1px solid var(--ln);padding:2.2mm 2.6mm;text-align:left;vertical-align:top}
+th{background:var(--g);color:#fff;font-weight:700}
+.lines div{border-bottom:1px solid var(--ln);height:8mm}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:5mm}
+.tag{display:inline-block;background:var(--t);color:#fff;font-weight:800;font-size:8.5pt;padding:1mm 3mm;border-radius:10mm;margin-bottom:2mm}
+.night-h{display:flex;align-items:baseline;gap:4mm;margin-bottom:2mm}
+.night-h .big{font-size:44pt;font-weight:900;color:var(--t);line-height:1}
+.small{font-size:9pt;color:var(--mu)}
+/* capa */
+.cover{background:var(--g);color:#fff;display:flex;flex-direction:column;justify-content:space-between;padding:26mm 20mm}
+.cover h1{color:#fff;font-size:44pt}
+.cover .hand{color:var(--y);font-size:26pt;margin-top:4mm}
+.cover .moon{width:46mm;height:46mm;border-radius:50%;background:var(--y);box-shadow:-11mm -4mm 0 0 var(--g) inset;margin-bottom:12mm}
+.cover .sub{font-size:14pt;font-weight:600;margin-top:10mm;max-width:150mm;color:#e9f5ee}
+.cover .foot{font-size:9pt;color:#a9c9b8;border-top:1px solid #2f5e4b;padding-top:5mm}
+.toc li{display:flex;justify-content:space-between;border-bottom:1px dashed var(--ln);padding:2.4mm 0;font-weight:600}
+.toc li span:last-child{color:var(--t);font-weight:800}
+
+.rc-h{background:var(--g);color:#fff;border-radius:5mm;padding:9mm 9mm 8mm;margin-bottom:6mm;position:relative;overflow:hidden}
+.rc-h .cat{color:var(--y);font-weight:800;font-size:8.5pt;letter-spacing:.14em;text-transform:uppercase}
+.rc-h h2{color:#fff;margin:2mm 0 3mm;font-size:22pt}
+.rc-h .meta span{display:inline-block;background:rgba(255,255,255,.12);border-radius:10mm;padding:1mm 4mm;margin-right:2mm;font-size:9.5pt;font-weight:600}
+.rc-h .n{position:absolute;right:8mm;top:4mm;font-size:46pt;font-weight:900;color:var(--t);opacity:.9}
+.rc{display:grid;grid-template-columns:1fr 1.35fr;gap:7mm}
+.rc ul{padding-left:5mm}.rc li{margin-bottom:1.8mm;font-size:10.8pt}
+.rc ol{padding-left:6mm}.rc ol li{margin-bottom:2.6mm}
+.sec{background:var(--g);color:#fff;display:flex;flex-direction:column;justify-content:center}
+.sec h1{color:#fff;font-size:40pt}.sec .hand{color:var(--y);font-size:24pt;margin-top:4mm}
+.sec p{color:#e9f5ee;font-size:13pt;margin-top:8mm;max-width:150mm}
+.idx li{display:flex;justify-content:space-between;border-bottom:1px dashed var(--ln);padding:1.3mm 0;font-size:10pt}
+.idx li span:last-child{color:var(--t);font-weight:800}
+.cols{columns:2;column-gap:8mm}
+</style></head><body><section class="pg cover"><div><div class="moon"></div><div class="kick" style="color:var(--y)">Bônus · as 2 noites de pausa</div><h1>Cardápio<br>do Fim de Semana</h1><div class="hand">pausa sem virar delivery</div><p class="sub">15 receitas de pizza, lanche, petisco e doce pras noites livres da semana.</p></div><div class="foot">Bônus do Protocolo Jejum Noturno. Material educativo, não substitui orientação profissional.</div></section><section class="pg "><div class="kick">Como usar</div><h2>A pausa faz parte do método</h2><p class="lead">Nas 2 noites de pausa você come o que quiser. Este cardápio existe pra que "o que quiser" seja gostoso, feito em casa e não um pedido de delivery às 22h.</p>
+<div class="box m"><ul class="d"><li>Escolha 1 receita pra cada noite de pausa no começo da semana.</li><li>Compre os ingredientes junto com a lista da semana.</li><li>Mesmo na pausa, escove os dentes antes de deitar.</li><li>No dia seguinte, volte ao roteiro sem compensar.</li></ul></div><div class="box y"><h3 style="margin-top:0">Aviso importante</h3><p style="margin:0;font-size:10pt">Material educativo sobre alimentação e hábitos. Não substitui orientação de profissional de saúde. Se você tem diabetes, usa medicação contínua, está grávida ou amamentando, tem alergias ou histórico de transtorno alimentar, converse com um profissional antes de mudar sua alimentação ou fazer qualquer tipo de jejum.</p></div><div class="num"><span>Cardápio do Fim de Semana</span><span>2</span></div></section><section class="pg "><div class="kick">Índice</div><h2>As receitas</h2><ul class="idx" style="list-style:none"><li><span>01 · Pizza de frigideira com massa de aveia</span><span>4</span></li><li><span>02 · Pizza de pão sírio</span><span>5</span></li><li><span>03 · Hambúrguer caseiro no prato</span><span>6</span></li><li><span>04 · Batata rústica de air fryer</span><span>7</span></li><li><span>05 · Wrap de frango crocante</span><span>8</span></li><li><span>06 · Cachorro-quente de frango desfiado</span><span>9</span></li><li><span>07 · Tapioca de pizza</span><span>10</span></li><li><span>08 · Frango à passarinho de air fryer</span><span>11</span></li><li><span>09 · Iscas de peixe empanadas</span><span>12</span></li><li><span>10 · Bolinho de arroz assado</span><span>13</span></li><li><span>11 · Pipoca de panela temperada</span><span>14</span></li><li><span>12 · Chips de batata-doce</span><span>15</span></li><li><span>13 · Petit gâteau de caneca</span><span>16</span></li><li><span>14 · Pavê de morango no pote</span><span>17</span></li><li><span>15 · Churros de air fryer</span><span>18</span></li></ul><div class="num"><span>Cardápio do Fim de Semana</span><span>3</span></div></section><section class="pg "><div class="rc-h"><div class="cat">PIZZAS E LANCHES</div><h2>Pizza de frigideira com massa de aveia</h2><div class="meta"><span>⏱ 20 min</span><span>🍽 2 porções</span></div><div class="n">01</div></div>
+<div class="rc"><div class="box" style="margin:0"><h3 style="margin-top:0">Ingredientes</h3><ul><li>2 ovos</li><li>4 colheres (sopa) de aveia</li><li>3 colheres (sopa) de leite</li><li>molho de tomate</li><li>queijo muçarela</li><li>tomate e orégano</li></ul></div><div><h3 style="margin-top:0">Modo de preparo</h3><ol><li>Bata ovos, aveia e leite.</li><li>Despeje em frigideira untada e doure dos dois lados.</li><li>Cubra com molho, queijo e tomate.</li><li>Tampe até o queijo derreter.</li></ol>
+<div class="box y"><b>Dica:</b> Massa pronta em 5 minutos, sem fermento.</div></div></div>
+<div class="box g" style="margin-top:6mm"><h3 style="margin-top:0">Por que funciona à noite</h3><p style="margin:0">Feito em casa, na porção certa: você aproveita a noite livre sem o exagero do delivery.</p></div>
+<div class="box"><span class="small">Minhas anotações (deu certo? o que mudar?)</span><div class="lines"><div></div><div></div><div></div></div></div><div class="num"><span>Cardápio do Fim de Semana</span><span>4</span></div></section><section class="pg "><div class="rc-h"><div class="cat">PIZZAS E LANCHES</div><h2>Pizza de pão sírio</h2><div class="meta"><span>⏱ 15 min</span><span>🍽 2 porções</span></div><div class="n">02</div></div>
+<div class="rc"><div class="box" style="margin:0"><h3 style="margin-top:0">Ingredientes</h3><ul><li>2 pães sírios integrais</li><li>molho de tomate</li><li>muçarela</li><li>frango desfiado ou atum</li><li>orégano</li></ul></div><div><h3 style="margin-top:0">Modo de preparo</h3><ol><li>Espalhe o molho no pão.</li><li>Cubra com queijo e recheio.</li><li>Asse na air fryer por 6 min a 180 °C.</li><li>Finalize com orégano.</li></ol>
+<div class="box y"><b>Dica:</b> A pizza de sexta que não vira delivery.</div></div></div>
+<div class="box g" style="margin-top:6mm"><h3 style="margin-top:0">Por que funciona à noite</h3><p style="margin:0">Feito em casa, na porção certa: você aproveita a noite livre sem o exagero do delivery.</p></div>
+<div class="box"><span class="small">Minhas anotações (deu certo? o que mudar?)</span><div class="lines"><div></div><div></div><div></div></div></div><div class="num"><span>Cardápio do Fim de Semana</span><span>5</span></div></section><section class="pg "><div class="rc-h"><div class="cat">PIZZAS E LANCHES</div><h2>Hambúrguer caseiro no prato</h2><div class="meta"><span>⏱ 25 min</span><span>🍽 4 unidades</span></div><div class="n">03</div></div>
+<div class="rc"><div class="box" style="margin:0"><h3 style="margin-top:0">Ingredientes</h3><ul><li>400 g de carne moída</li><li>1/2 cebola ralada</li><li>sal e pimenta</li><li>pão de hambúrguer integral</li><li>alface, tomate e queijo</li></ul></div><div><h3 style="margin-top:0">Modo de preparo</h3><ol><li>Tempere a carne e modele 4 hambúrgueres.</li><li>Grelhe 4 min de cada lado.</li><li>Monte com salada e queijo.</li><li>Sirva com batata rústica (receita ao lado).</li></ol>
+<div class="box y"><b>Dica:</b> Congele os discos crus separados por papel-manteiga.</div></div></div>
+<div class="box g" style="margin-top:6mm"><h3 style="margin-top:0">Por que funciona à noite</h3><p style="margin:0">Feito em casa, na porção certa: você aproveita a noite livre sem o exagero do delivery.</p></div>
+<div class="box"><span class="small">Minhas anotações (deu certo? o que mudar?)</span><div class="lines"><div></div><div></div><div></div></div></div><div class="num"><span>Cardápio do Fim de Semana</span><span>6</span></div></section><section class="pg "><div class="rc-h"><div class="cat">PIZZAS E LANCHES</div><h2>Batata rústica de air fryer</h2><div class="meta"><span>⏱ 25 min</span><span>🍽 3 porções</span></div><div class="n">04</div></div>
+<div class="rc"><div class="box" style="margin:0"><h3 style="margin-top:0">Ingredientes</h3><ul><li>3 batatas com casca em gomos</li><li>1 colher (sopa) de azeite</li><li>alecrim, páprica e sal</li></ul></div><div><h3 style="margin-top:0">Modo de preparo</h3><ol><li>Tempere as batatas.</li><li>Coloque na air fryer a 200 °C.</li><li>Asse 20 min, sacudindo na metade.</li><li>Sirva quente.</li></ol>
+<div class="box y"><b>Dica:</b> Sem óleo de fritura e crocante.</div></div></div>
+<div class="box g" style="margin-top:6mm"><h3 style="margin-top:0">Por que funciona à noite</h3><p style="margin:0">Feito em casa, na porção certa: você aproveita a noite livre sem o exagero do delivery.</p></div>
+<div class="box"><span class="small">Minhas anotações (deu certo? o que mudar?)</span><div class="lines"><div></div><div></div><div></div></div></div><div class="num"><span>Cardápio do Fim de Semana</span><span>7</span></div></section><section class="pg "><div class="rc-h"><div class="cat">PIZZAS E LANCHES</div><h2>Wrap de frango crocante</h2><div class="meta"><span>⏱ 20 min</span><span>🍽 2 unidades</span></div><div class="n">05</div></div>
+<div class="rc"><div class="box" style="margin:0"><h3 style="margin-top:0">Ingredientes</h3><ul><li>2 tortilhas integrais</li><li>200 g de frango empanado na aveia e assado</li><li>alface</li><li>tomate</li><li>molho de iogurte</li></ul></div><div><h3 style="margin-top:0">Modo de preparo</h3><ol><li>Empane o frango na aveia temperada e asse 12 min.</li><li>Aqueça as tortilhas.</li><li>Recheie com salada, frango e molho.</li><li>Enrole e corte ao meio.</li></ol>
+<div class="box y"><b>Dica:</b> Molho: iogurte, limão, sal e cebolinha.</div></div></div>
+<div class="box g" style="margin-top:6mm"><h3 style="margin-top:0">Por que funciona à noite</h3><p style="margin:0">Feito em casa, na porção certa: você aproveita a noite livre sem o exagero do delivery.</p></div>
+<div class="box"><span class="small">Minhas anotações (deu certo? o que mudar?)</span><div class="lines"><div></div><div></div><div></div></div></div><div class="num"><span>Cardápio do Fim de Semana</span><span>8</span></div></section><section class="pg "><div class="rc-h"><div class="cat">PIZZAS E LANCHES</div><h2>Cachorro-quente de frango desfiado</h2><div class="meta"><span>⏱ 20 min</span><span>🍽 4 unidades</span></div><div class="n">06</div></div>
+<div class="rc"><div class="box" style="margin:0"><h3 style="margin-top:0">Ingredientes</h3><ul><li>4 pães de cachorro-quente</li><li>2 xícaras de frango desfiado ao molho de tomate</li><li>milho</li><li>batata palha opcional</li></ul></div><div><h3 style="margin-top:0">Modo de preparo</h3><ol><li>Prepare o frango ao molho.</li><li>Abra os pães.</li><li>Recheie com frango e milho.</li><li>Finalize com pouco de batata palha.</li></ol>
+<div class="box y"><b>Dica:</b> Agrada a família inteira.</div></div></div>
+<div class="box g" style="margin-top:6mm"><h3 style="margin-top:0">Por que funciona à noite</h3><p style="margin:0">Feito em casa, na porção certa: você aproveita a noite livre sem o exagero do delivery.</p></div>
+<div class="box"><span class="small">Minhas anotações (deu certo? o que mudar?)</span><div class="lines"><div></div><div></div><div></div></div></div><div class="num"><span>Cardápio do Fim de Semana</span><span>9</span></div></section><section class="pg "><div class="rc-h"><div class="cat">PIZZAS E LANCHES</div><h2>Tapioca de pizza</h2><div class="meta"><span>⏱ 10 min</span><span>🍽 1 unidade</span></div><div class="n">07</div></div>
+<div class="rc"><div class="box" style="margin:0"><h3 style="margin-top:0">Ingredientes</h3><ul><li>3 colheres (sopa) de goma de tapioca</li><li>molho de tomate</li><li>muçarela</li><li>tomate</li><li>orégano</li></ul></div><div><h3 style="margin-top:0">Modo de preparo</h3><ol><li>Espalhe a goma na frigideira.</li><li>Quando firmar, vire.</li><li>Cubra com molho, queijo e tomate.</li><li>Tampe até derreter.</li></ol>
+<div class="box y"><b>Dica:</b> Lanche de domingo em 10 minutos.</div></div></div>
+<div class="box g" style="margin-top:6mm"><h3 style="margin-top:0">Por que funciona à noite</h3><p style="margin:0">Feito em casa, na porção certa: você aproveita a noite livre sem o exagero do delivery.</p></div>
+<div class="box"><span class="small">Minhas anotações (deu certo? o que mudar?)</span><div class="lines"><div></div><div></div><div></div></div></div><div class="num"><span>Cardápio do Fim de Semana</span><span>10</span></div></section><section class="pg "><div class="rc-h"><div class="cat">PETISCOS</div><h2>Frango à passarinho de air fryer</h2><div class="meta"><span>⏱ 25 min</span><span>🍽 3 porções</span></div><div class="n">08</div></div>
+<div class="rc"><div class="box" style="margin:0"><h3 style="margin-top:0">Ingredientes</h3><ul><li>500 g de coxinha da asa</li><li>alho</li><li>limão</li><li>sal</li><li>salsinha</li></ul></div><div><h3 style="margin-top:0">Modo de preparo</h3><ol><li>Tempere o frango com alho, limão e sal por 10 min.</li><li>Asse na air fryer a 200 °C por 20 min.</li><li>Sacuda na metade.</li><li>Finalize com salsinha e alho dourado.</li></ol>
+<div class="box y"><b>Dica:</b> Petisco de jogo sem fritura.</div></div></div>
+<div class="box g" style="margin-top:6mm"><h3 style="margin-top:0">Por que funciona à noite</h3><p style="margin:0">Petisco assado, não frito: dá pra dividir no jogo ou no filme sem pesar.</p></div>
+<div class="box"><span class="small">Minhas anotações (deu certo? o que mudar?)</span><div class="lines"><div></div><div></div><div></div></div></div><div class="num"><span>Cardápio do Fim de Semana</span><span>11</span></div></section><section class="pg "><div class="rc-h"><div class="cat">PETISCOS</div><h2>Iscas de peixe empanadas</h2><div class="meta"><span>⏱ 20 min</span><span>🍽 2 porções</span></div><div class="n">09</div></div>
+<div class="rc"><div class="box" style="margin:0"><h3 style="margin-top:0">Ingredientes</h3><ul><li>300 g de tilápia em tiras</li><li>1 ovo</li><li>farinha de aveia ou farinha panko</li><li>limão e sal</li></ul></div><div><h3 style="margin-top:0">Modo de preparo</h3><ol><li>Tempere o peixe com limão e sal.</li><li>Passe no ovo e na farinha.</li><li>Asse na air fryer a 200 °C por 12 min.</li><li>Sirva com limão.</li></ol>
+<div class="box y"><b>Dica:</b> Crocante por fora, sem óleo.</div></div></div>
+<div class="box g" style="margin-top:6mm"><h3 style="margin-top:0">Por que funciona à noite</h3><p style="margin:0">Petisco assado, não frito: dá pra dividir no jogo ou no filme sem pesar.</p></div>
+<div class="box"><span class="small">Minhas anotações (deu certo? o que mudar?)</span><div class="lines"><div></div><div></div><div></div></div></div><div class="num"><span>Cardápio do Fim de Semana</span><span>12</span></div></section><section class="pg "><div class="rc-h"><div class="cat">PETISCOS</div><h2>Bolinho de arroz assado</h2><div class="meta"><span>⏱ 25 min</span><span>🍽 12 unidades</span></div><div class="n">10</div></div>
+<div class="rc"><div class="box" style="margin:0"><h3 style="margin-top:0">Ingredientes</h3><ul><li>2 xícaras de arroz cozido</li><li>1 ovo</li><li>2 colheres (sopa) de queijo ralado</li><li>salsinha</li><li>2 colheres (sopa) de aveia</li></ul></div><div><h3 style="margin-top:0">Modo de preparo</h3><ol><li>Misture tudo.</li><li>Modele bolinhos.</li><li>Asse na air fryer a 200 °C por 15 min.</li><li>Sirva morno.</li></ol>
+<div class="box y"><b>Dica:</b> Aproveita o arroz que sobrou.</div></div></div>
+<div class="box g" style="margin-top:6mm"><h3 style="margin-top:0">Por que funciona à noite</h3><p style="margin:0">Petisco assado, não frito: dá pra dividir no jogo ou no filme sem pesar.</p></div>
+<div class="box"><span class="small">Minhas anotações (deu certo? o que mudar?)</span><div class="lines"><div></div><div></div><div></div></div></div><div class="num"><span>Cardápio do Fim de Semana</span><span>13</span></div></section><section class="pg "><div class="rc-h"><div class="cat">PETISCOS</div><h2>Pipoca de panela temperada</h2><div class="meta"><span>⏱ 10 min</span><span>🍽 2 porções</span></div><div class="n">11</div></div>
+<div class="rc"><div class="box" style="margin:0"><h3 style="margin-top:0">Ingredientes</h3><ul><li>1/2 xícara de milho de pipoca</li><li>1 colher (chá) de azeite</li><li>sal, páprica ou ervas</li></ul></div><div><h3 style="margin-top:0">Modo de preparo</h3><ol><li>Aqueça o azeite com 3 grãos.</li><li>Quando estourarem, junte o resto e tampe.</li><li>Chacoalhe até parar de estourar.</li><li>Tempere.</li></ol>
+<div class="box y"><b>Dica:</b> Pra sessão de filme, troque o saco de salgadinho.</div></div></div>
+<div class="box g" style="margin-top:6mm"><h3 style="margin-top:0">Por que funciona à noite</h3><p style="margin:0">Petisco assado, não frito: dá pra dividir no jogo ou no filme sem pesar.</p></div>
+<div class="box"><span class="small">Minhas anotações (deu certo? o que mudar?)</span><div class="lines"><div></div><div></div><div></div></div></div><div class="num"><span>Cardápio do Fim de Semana</span><span>14</span></div></section><section class="pg "><div class="rc-h"><div class="cat">PETISCOS</div><h2>Chips de batata-doce</h2><div class="meta"><span>⏱ 25 min</span><span>🍽 2 porções</span></div><div class="n">12</div></div>
+<div class="rc"><div class="box" style="margin:0"><h3 style="margin-top:0">Ingredientes</h3><ul><li>1 batata-doce em lâminas finas</li><li>sal</li><li>páprica</li><li>spray de azeite</li></ul></div><div><h3 style="margin-top:0">Modo de preparo</h3><ol><li>Seque bem as lâminas.</li><li>Tempere.</li><li>Asse na air fryer a 180 °C por 15 a 20 min, sacudindo.</li><li>Deixe esfriar pra crocar.</li></ol>
+<div class="box y"><b>Dica:</b> Use mandolina pra fatiar fino.</div></div></div>
+<div class="box g" style="margin-top:6mm"><h3 style="margin-top:0">Por que funciona à noite</h3><p style="margin:0">Petisco assado, não frito: dá pra dividir no jogo ou no filme sem pesar.</p></div>
+<div class="box"><span class="small">Minhas anotações (deu certo? o que mudar?)</span><div class="lines"><div></div><div></div><div></div></div></div><div class="num"><span>Cardápio do Fim de Semana</span><span>15</span></div></section><section class="pg "><div class="rc-h"><div class="cat">DOCE DE FIM DE SEMANA</div><h2>Petit gâteau de caneca</h2><div class="meta"><span>⏱ 5 min</span><span>🍽 1 porção</span></div><div class="n">13</div></div>
+<div class="rc"><div class="box" style="margin:0"><h3 style="margin-top:0">Ingredientes</h3><ul><li>1 ovo</li><li>1 colher (sopa) de cacau</li><li>1 colher (sopa) de farinha</li><li>1 colher (sopa) de açúcar mascavo</li><li>1 quadradinho de chocolate 70%</li></ul></div><div><h3 style="margin-top:0">Modo de preparo</h3><ol><li>Misture ovo, cacau, farinha e açúcar.</li><li>Coloque o chocolate no meio.</li><li>Micro-ondas por 50 s.</li><li>Coma morno.</li></ol>
+<div class="box y"><b>Dica:</b> Porção única: a sobremesa da noite de pausa.</div></div></div>
+<div class="box g" style="margin-top:6mm"><h3 style="margin-top:0">Por que funciona à noite</h3><p style="margin:0">Doce de porção única: a vontade é atendida e a noite termina ali.</p></div>
+<div class="box"><span class="small">Minhas anotações (deu certo? o que mudar?)</span><div class="lines"><div></div><div></div><div></div></div></div><div class="num"><span>Cardápio do Fim de Semana</span><span>16</span></div></section><section class="pg "><div class="rc-h"><div class="cat">DOCE DE FIM DE SEMANA</div><h2>Pavê de morango no pote</h2><div class="meta"><span>⏱ 15 min</span><span>🍽 4 potes</span></div><div class="n">14</div></div>
+<div class="rc"><div class="box" style="margin:0"><h3 style="margin-top:0">Ingredientes</h3><ul><li>8 biscoitos de maisena</li><li>1 pote de iogurte grego</li><li>1 colher (sopa) de mel</li><li>1 xícara de morangos</li></ul></div><div><h3 style="margin-top:0">Modo de preparo</h3><ol><li>Esfarele os biscoitos.</li><li>Misture o iogurte com o mel.</li><li>Monte camadas nos potes.</li><li>Gele por 1 h.</li></ol>
+<div class="box y"><b>Dica:</b> Já vem porcionado.</div></div></div>
+<div class="box g" style="margin-top:6mm"><h3 style="margin-top:0">Por que funciona à noite</h3><p style="margin:0">Doce de porção única: a vontade é atendida e a noite termina ali.</p></div>
+<div class="box"><span class="small">Minhas anotações (deu certo? o que mudar?)</span><div class="lines"><div></div><div></div><div></div></div></div><div class="num"><span>Cardápio do Fim de Semana</span><span>17</span></div></section><section class="pg "><div class="rc-h"><div class="cat">DOCE DE FIM DE SEMANA</div><h2>Churros de air fryer</h2><div class="meta"><span>⏱ 20 min</span><span>🍽 10 unidades</span></div><div class="n">15</div></div>
+<div class="rc"><div class="box" style="margin:0"><h3 style="margin-top:0">Ingredientes</h3><ul><li>1 xícara de água</li><li>1 xícara de farinha</li><li>1 colher (sopa) de manteiga</li><li>canela e açúcar pra polvilhar</li></ul></div><div><h3 style="margin-top:0">Modo de preparo</h3><ol><li>Ferva a água com a manteiga e junte a farinha, mexendo.</li><li>Coloque no saco de confeitar e modele.</li><li>Asse na air fryer a 200 °C por 10 min.</li><li>Passe na canela com pouco açúcar.</li></ol>
+<div class="box y"><b>Dica:</b> Petisco doce pra dividir.</div></div></div>
+<div class="box g" style="margin-top:6mm"><h3 style="margin-top:0">Por que funciona à noite</h3><p style="margin:0">Doce de porção única: a vontade é atendida e a noite termina ali.</p></div>
+<div class="box"><span class="small">Minhas anotações (deu certo? o que mudar?)</span><div class="lines"><div></div><div></div><div></div></div></div><div class="num"><span>Cardápio do Fim de Semana</span><span>18</span></div></section></body></html>
