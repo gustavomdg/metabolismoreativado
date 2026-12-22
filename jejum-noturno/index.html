@@ -335,10 +335,11 @@ input[type=range]{width:100%;margin:18px 0 6px;accent-color:var(--t);height:30px
     <div class="de" style="text-decoration:none">Menos que uma pizza de sexta</div>
     <div class="por"><small>R$</small><span class="pPor">17</span></div>
     <div class="pix">pagamento único · Pix ou cartão · acesso imediato no e-mail</div>
+    <p class="note" style="font-size:12.5px;margin:8px 0 12px">Conteúdo educativo para maiores de 18 anos. Quem tem diabetes, usa medicação, está grávida ou amamentando ou tem histórico de transtorno alimentar deve falar com um profissional de saúde antes de fazer jejum.</p>
     <a class="btn cta" href="#" data-cta="preco">Quero o meu Fechamento Noturno →</a>
   </div>
 
-  <div class="guar"><div class="s"><b>7</b>DIAS</div><div><b style="color:var(--g)">Garantia de 7 dias</b><p style="font-size:14.5px;color:var(--mu);margin-top:3px">Aplique as primeiras noites. Se não gostar, peça o reembolso em até 7 dias e recebe 100% de volta.</p></div></div>
+  <div class="guar"><div class="s"><b>7</b>DIAS</div><div><b style="color:var(--g)">Garantia de 7 dias</b><p style="font-size:14.5px;color:var(--mu);margin-top:3px">Aplique as primeiras noites. Se não gostar, peça o reembolso em até 7 dias pelo suporte indicado no e-mail de compra e recebe 100% de volta.</p></div></div>
 
   <div class="sec faq">
     <h2>Perguntas frequentes</h2>
@@ -452,7 +453,9 @@ function toast(t){var e=$('#toast');e.textContent=t;e.style.display='block';setT
 $$('.cta').forEach(function(a){a.addEventListener('click',function(ev){
   ev.preventDefault(); var u=checkoutUrl();
   if(!u){toast('Checkout ainda não configurado.');return}
-  location.href=u;
+  // Evento próprio do clique (o InitiateCheckout oficial fica com o checkout da Cakto, para não contar duas vezes)
+  px('CliqueCheckout',{botao:a.getAttribute('data-cta'),value:+C.PRECO,currency:'BRL'});
+  setTimeout(function(){location.href=u},300);
 })});
 })();
 </script>
