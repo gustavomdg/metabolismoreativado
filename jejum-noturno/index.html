@@ -13,8 +13,8 @@
 /* ===== CONFIG (só mexer aqui) ===== */
 window.PJN = {
   CHECKOUT_URL: "https://pay.cakto.com.br/36khcx8_1359765",   // link do checkout Cakto do Protocolo Jejum Noturno. Vazio = botão mostra aviso.
-  PRECO: "27",
-  PRECO_DE: "97"
+  PRECO: "17",
+  PRECO_DE: ""   // sem preço "de": o produto nunca foi vendido a um valor maior
 };
 </script>
 <style>
@@ -324,15 +324,16 @@ input[type=range]{width:100%;margin:18px 0 6px;accent-color:var(--t);height:30px
 
   <div class="sec">
     <h2>O que você recebe</h2>
-    <div class="inc"><span class="n">1</span><div><h4>Seu horário de corte e sua janela</h4><p>Calculados pelo teste a partir do horário do seu jantar e do seu sono.</p></div></div>
-    <div class="inc"><span class="n">2</span><div><h4>Roteiro das 5 noites</h4><p>Os 7 passos do Fechamento Noturno aplicados noite a noite, do fim do jantar até a hora de dormir.</p></div></div>
-    <div class="inc"><span class="n">3</span><div><h4>Respostas prontas para a vontade</h4><p>O que fazer na hora exata em que a vontade de beliscar aperta.</p></div></div>
-    <div class="inc" style="border:0"><span class="n">4</span><div><h4>Guia das 2 noites de pausa</h4><p>Como aproveitar o fim de semana sem perder o ritmo da semana seguinte.</p></div></div>
+    <div class="inc"><span class="n">1</span><div><h4>O Fechamento Noturno</h4><p>Seu horário de fechar a cozinha e os 7 passos depois do jantar, do fim da refeição até a hora de dormir.</p></div></div>
+    <div class="inc"><span class="n">2</span><div><h4>30 jantares que seguram a fome até dormir</h4><p>Frango, carne, ovos, peixe e sopas, com ingredientes de mercado e preparo em até 30 minutos.</p></div></div>
+    <div class="inc"><span class="n">3</span><div><h4>20 doces e chás da noite</h4><p>Em porção pequena e sem açúcar refinado, para fechar o jantar sem ir atrás do pote de doce.</p></div></div>
+    <div class="inc"><span class="n">4</span><div><h4>Roteiro de 7 noites</h4><p>5 noites guiadas e 2 de pausa, com o jantar, o doce e o passo de cada noite.</p></div></div>
+    <div class="inc" style="border:0"><span class="n">5</span><div><h4>Lista de compras e registro da semana</h4><p>Tudo o que comprar no mercado e uma folha simples para marcar as suas noites.</p></div></div>
   </div>
 
   <div class="price">
-    <div class="de">De R$ <span class="pDe">97</span></div>
-    <div class="por"><small>R$</small><span class="pPor">27</span></div>
+    <div class="de" style="text-decoration:none">Menos que uma pizza de sexta</div>
+    <div class="por"><small>R$</small><span class="pPor">17</span></div>
     <div class="pix">pagamento único · Pix ou cartão · acesso imediato no e-mail</div>
     <a class="btn cta" href="#" data-cta="preco">Quero o meu Fechamento Noturno →</a>
   </div>
@@ -357,7 +358,7 @@ input[type=range]{width:100%;margin:18px 0 6px;accent-color:var(--t);height:30px
 </section>
 </main>
 
-<div class="sticky" id="sticky"><div class="wrap"><div class="p"><small>R$ <span class="pDe">97</span></small>R$ <span class="pPor">27</span></div><a class="btn cta" href="#" data-cta="sticky">Quero o meu roteiro</a></div></div>
+<div class="sticky" id="sticky"><div class="wrap"><div class="p">R$ <span class="pPor">17</span></div><a class="btn cta" href="#" data-cta="sticky">Quero o meu roteiro</a></div></div>
 <div class="toast" id="toast"></div>
 
 <script>
