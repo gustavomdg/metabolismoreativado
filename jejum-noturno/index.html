@@ -12,9 +12,9 @@
 <script>
 /* ===== CONFIG (só mexer aqui) ===== */
 window.PJN = {
-  CHECKOUT_URL: "https://pay.cakto.com.br/36khcx8_1359765",   // link do checkout Cakto do Protocolo Jejum Noturno. Vazio = botão mostra aviso.
-  PRECO: "27",
-  PRECO_DE: "97"
+  CHECKOUT_URL: "https://pay.hubla.com.br/1czo7EgYSZ5cOtQaPpJe",   // link do checkout Hubla do Protocolo Jejum Noturno. Vazio = botão mostra aviso.
+  PRECO: "17",
+  PRECO_DE: ""   // sem preço "de": o produto nunca foi vendido a um valor maior
 };
 </script>
 <style>
@@ -324,20 +324,22 @@ input[type=range]{width:100%;margin:18px 0 6px;accent-color:var(--t);height:30px
 
   <div class="sec">
     <h2>O que você recebe</h2>
-    <div class="inc"><span class="n">1</span><div><h4>Seu horário de corte e sua janela</h4><p>Calculados pelo teste a partir do horário do seu jantar e do seu sono.</p></div></div>
-    <div class="inc"><span class="n">2</span><div><h4>Roteiro das 5 noites</h4><p>Os 7 passos do Fechamento Noturno aplicados noite a noite, do fim do jantar até a hora de dormir.</p></div></div>
-    <div class="inc"><span class="n">3</span><div><h4>Respostas prontas para a vontade</h4><p>O que fazer na hora exata em que a vontade de beliscar aperta.</p></div></div>
-    <div class="inc" style="border:0"><span class="n">4</span><div><h4>Guia das 2 noites de pausa</h4><p>Como aproveitar o fim de semana sem perder o ritmo da semana seguinte.</p></div></div>
+    <div class="inc"><span class="n">1</span><div><h4>O Fechamento Noturno</h4><p>Seu horário de fechar a cozinha e os 7 passos depois do jantar, do fim da refeição até a hora de dormir.</p></div></div>
+    <div class="inc"><span class="n">2</span><div><h4>30 jantares que seguram a fome até dormir</h4><p>Frango, carne, ovos, peixe e sopas, com ingredientes de mercado e preparo em até 30 minutos.</p></div></div>
+    <div class="inc"><span class="n">3</span><div><h4>20 doces e chás da noite</h4><p>Em porção pequena e sem açúcar refinado, para fechar o jantar sem ir atrás do pote de doce.</p></div></div>
+    <div class="inc"><span class="n">4</span><div><h4>Roteiro de 7 noites</h4><p>5 noites guiadas e 2 de pausa, com o jantar, o doce e o passo de cada noite.</p></div></div>
+    <div class="inc" style="border:0"><span class="n">5</span><div><h4>Lista de compras e registro da semana</h4><p>Tudo o que comprar no mercado e uma folha simples para marcar as suas noites.</p></div></div>
   </div>
 
   <div class="price">
-    <div class="de">De R$ <span class="pDe">97</span></div>
-    <div class="por"><small>R$</small><span class="pPor">27</span></div>
+    <div class="de" style="text-decoration:none">Menos que uma pizza de sexta</div>
+    <div class="por"><small>R$</small><span class="pPor">17</span></div>
     <div class="pix">pagamento único · Pix ou cartão · acesso imediato no e-mail</div>
+    <p class="note" style="font-size:12.5px;margin:8px 0 12px;color:#b9c9c0">Conteúdo educativo para maiores de 18 anos. Quem tem diabetes, usa medicação, está grávida ou amamentando ou tem histórico de transtorno alimentar deve falar com um profissional de saúde antes de fazer jejum.</p>
     <a class="btn cta" href="#" data-cta="preco">Quero o meu Fechamento Noturno →</a>
   </div>
 
-  <div class="guar"><div class="s"><b>7</b>DIAS</div><div><b style="color:var(--g)">Garantia de 7 dias</b><p style="font-size:14.5px;color:var(--mu);margin-top:3px">Aplique as primeiras noites. Se não gostar, peça o reembolso em até 7 dias e recebe 100% de volta.</p></div></div>
+  <div class="guar"><div class="s"><b>7</b>DIAS</div><div><b style="color:var(--g)">Garantia de 7 dias</b><p style="font-size:14.5px;color:var(--mu);margin-top:3px">Aplique as primeiras noites. Se não gostar, peça o reembolso em até 7 dias pelo suporte indicado no e-mail de compra e recebe 100% de volta.</p></div></div>
 
   <div class="sec faq">
     <h2>Perguntas frequentes</h2>
@@ -357,7 +359,7 @@ input[type=range]{width:100%;margin:18px 0 6px;accent-color:var(--t);height:30px
 </section>
 </main>
 
-<div class="sticky" id="sticky"><div class="wrap"><div class="p"><small>R$ <span class="pDe">97</span></small>R$ <span class="pPor">27</span></div><a class="btn cta" href="#" data-cta="sticky">Quero o meu roteiro</a></div></div>
+<div class="sticky" id="sticky"><div class="wrap"><div class="p">R$ <span class="pPor">17</span></div><a class="btn cta" href="#" data-cta="sticky">Quero o meu roteiro</a></div></div>
 <div class="toast" id="toast"></div>
 
 <script>
@@ -451,7 +453,9 @@ function toast(t){var e=$('#toast');e.textContent=t;e.style.display='block';setT
 $$('.cta').forEach(function(a){a.addEventListener('click',function(ev){
   ev.preventDefault(); var u=checkoutUrl();
   if(!u){toast('Checkout ainda não configurado.');return}
-  location.href=u;
+  // Evento próprio do clique. O script da Utmify também envia InitiateCheckout aqui: não usar essa contagem para decidir verba.
+  px('CliqueCheckout',{botao:a.getAttribute('data-cta'),value:+C.PRECO,currency:'BRL'});
+  setTimeout(function(){location.href=u},300);
 })});
 })();
 </script>
