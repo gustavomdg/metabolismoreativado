@@ -12,7 +12,7 @@
 <script>
 /* ===== CONFIG (só mexer aqui) ===== */
 window.PJN = {
-  CHECKOUT_URL: "https://pay.cakto.com.br/36khcx8_1359765",   // link do checkout Cakto do Protocolo Jejum Noturno. Vazio = botão mostra aviso.
+  CHECKOUT_URL: "https://pay.hubla.com.br/1czo7EgYSZ5cOtQaPpJe",   // link do checkout Hubla do Protocolo Jejum Noturno. Vazio = botão mostra aviso.
   PRECO: "17",
   PRECO_DE: ""   // sem preço "de": o produto nunca foi vendido a um valor maior
 };
@@ -453,7 +453,7 @@ function toast(t){var e=$('#toast');e.textContent=t;e.style.display='block';setT
 $$('.cta').forEach(function(a){a.addEventListener('click',function(ev){
   ev.preventDefault(); var u=checkoutUrl();
   if(!u){toast('Checkout ainda não configurado.');return}
-  // Evento próprio do clique (o InitiateCheckout oficial fica com o checkout da Cakto, para não contar duas vezes)
+  // Evento próprio do clique (o InitiateCheckout oficial fica com o checkout da Hubla, para não contar duas vezes)
   px('CliqueCheckout',{botao:a.getAttribute('data-cta'),value:+C.PRECO,currency:'BRL'});
   setTimeout(function(){location.href=u},300);
 })});
